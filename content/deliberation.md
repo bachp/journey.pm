@@ -13,6 +13,12 @@ A journey is not a work item to be disposed of. It is a deliberation with a retu
 
 Everything between the gates is iteration space, and it is deliberately the largest part of the journey. That is where the artifact climbs the fidelity ladder and where stakeholders discover what they actually think.
 
+## Who drives the iteration space
+
+The methodology does not require a human to push a journey through the iteration space step by step. Once an intent exists, an **agent can own the journey's momentum**: starting from the Product Definition and its declared context sources, it gathers evidence, drafts deltas, climbs the fidelity ladder, and pulls humans in only when information is missing or a gate requires human judgment.
+
+That splits execution from accountability cleanly: the agent owns progress; humans own intent, missing judgment, and gate decisions. Deliberation becomes asynchronous by default — curated, role-scoped requests routed to the exact stakeholder who holds the missing knowledge or objection right — while live sessions remain available when deeper discussion helps. How far an agent advances before asking is governed by the **autonomy dial**, capped by the journey's risk profile, and bounded by each role's veto rights.
+
 ## Consensus is per gate, per role, and not unanimity
 
 A gate passes when its assent rule is met, not when every participant actively agrees. What unanimity would cost in coordination, the methodology pays instead in **objection rights**: each role holds a veto exactly where its accountability lives, and raising a role's autonomy never removes its veto. That is what keeps "not unanimous" from becoming "nobody was asked."
@@ -72,7 +78,7 @@ The profile is a prediction, so the return can check it: the surfaces it named a
 incubating → idea → agreed → verified → accepted → merged
 ```
 
-`blocked` means a gate cannot pass *yet*: a dependency, a missing capability, an unresolved external decision. The agreement stands, the journey resumes when the blocker clears, and `blocked` carries no stigma. `rejected`, `split`, `merged_into`, and `archived` are terminal, with the rationale preserved in the record.
+`blocked` means a gate cannot pass *yet*: a dependency, a missing capability, an unresolved external decision. The agreement stands, the journey resumes when the blocker clears, and `blocked` carries no stigma. Inside the iteration space, waiting on a specific human answer does not stall the whole journey — unrelated evidence disciplines continue in parallel until a gate itself cannot pass without the answer. `rejected`, `split`, `merged_into`, and `archived` are terminal, with the rationale preserved in the record.
 
 Gates must be able to say "not now" without forcing "no", or every dependency wait becomes a premature funeral. Reopening a rejected journey is not a state transition: it is a new journey that cites the old one's record.
 
