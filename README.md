@@ -24,5 +24,7 @@ Tera templates in `templates/`. Pushes to `main` publish the site.
 
 ## Content and license
 
-- **Content:** CC BY-SA 4.0.
-- **Site code:** AGPL-3.0-or-later.
+- **Content** — everything under `content/` and `static/llms.txt` — is
+  licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+- **Site code** — templates, Sass, the Pages workflow — is licensed under
+  AGPL-3.0-or-later; the full text is in [LICENSE](LICENSE).
