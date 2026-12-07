@@ -1,11 +1,13 @@
 # journey.pm — The Deliberation Journey
 
-The public website for **The Deliberation Journey** — a software-development
-methodology for the agentic era. Built with
+The public home of **The Deliberation Journey** — a software-development
+methodology for the agentic era — built with
 [Zola](https://www.getzola.org/), hand-rolled theme (no vendored theme).
 
-The canonical statement of the methodology lives in the methodology
-repository, not here: this site distils it for a public audience.
+The pages under `content/` are the canonical statement of the methodology:
+the maintained definition, not a distillation of a document elsewhere.
+Everything downstream of it — implementations, skills, tooling — lives in
+other repositories and cites these pages.
 
 ## Local development
 

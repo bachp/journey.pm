@@ -1,5 +1,5 @@
 # journey.pm — The Deliberation Journey
-# Zola site configuration. See BRIEF.md (section 5) for the contract.
+# Zola site configuration for journey.pm.
 
 base_url = "https://journey.pm"
 title = "The Deliberation Journey"
