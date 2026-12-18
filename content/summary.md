@@ -60,7 +60,7 @@ The deltas fold into the definition; the journey freezes into its record. Reject
 
 ## What an implementation must satisfy
 
-The definition's shape is yours to choose. Three things are not:
+The definition's shape is yours to choose — formats, layout, and topology alike: one repository, or a [product home repo](/glossary/#product-home-repo) pointing at the repositories that hold the rest. Three things are not:
 
 1. An **intent-like** and a **behavior-like** projection exist — consensus binds to those, never to code.
 2. **Both regimes** exist — artifacts that evolve and govern, records that freeze and explain.

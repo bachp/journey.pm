@@ -12,7 +12,7 @@ Every conforming implementation must provide:
 2. **Both change regimes must exist.** Evolving artifacts that govern, and frozen records that explain. The return produces both outputs; an implementation with only one is missing half the model.
 3. **Journeys carry deltas plus decision and provenance artifacts.** A journey must carry deltas to definition artifacts *and* the decisions and provenance made along the way — otherwise the review object collapses back to code, and the methodology degenerates.
 
-Everything else — formats, layout, gate definitions, role sets, tooling — is the implementation's to choose.
+Everything else — formats, layout, repository topology, gate definitions, role sets, tooling — is the implementation's to choose.
 
 Run the three invariants against any candidate and the result decides how much of the methodology it realizes. Under this test, the existing spec-driven tools land as partial implementations: strong on the projections and the delta design, silent on the provenance regime and the [consensus semantics](/deliberation/). See [Comparisons](/comparisons/).
 

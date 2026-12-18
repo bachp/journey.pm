@@ -33,6 +33,18 @@ The **Product Definition is exactly the Maintained artifacts** — their sum. Me
 
 The separation is the core of the methodology. A maintained artifact stays short and current; it holds no history of the work. A provenance artifact records one moment in the work and is never edited to match the product. And because each step of a journey names the artifacts it needs as evidence, the process is measurable.
 
+## When the product spans repositories
+
+The Product Definition is one knowledge body, not necessarily one repository. Some products cannot be one repository — public and private code, teams and release cycles that do not belong together. There the definition is **federated**:
+
+- **The product home repo** holds the whole-product Maintained Artifacts — charter, system requirements, architecture, shared data models, the contracts between repositories — together with the Meta Artifacts: agent instructions, skills, the journey registry, the confidence dial. It is the repository a journey departs from, and the trunk the topology is named for.
+- **Each implementation repository** keeps its repo-local Maintained Artifacts — its requirements, tests, code — and its own history, remote, and issue tracker.
+- **Pointers** in the home repo's agent instructions name each other repository and where to find it. A pointer is navigation, not an artifact.
+
+The lift is unchanged: an agent started in one implementation repository sees only that repository; an agent started in the home repo sees the product. The boundary between the tiers is placement, not type — where an artifact lives does not change its regime. Something used by a single repository stays local; something used by more than one belongs at home, and interfaces to outside systems, interfaces between repositories, and stored data belong there from the beginning because they are almost always shared.
+
+A federated definition changes the return, not the gates: a journey departing from the home repo may reach into any repository its deltas touch, and the return is one record with one merge per repository. The merges are ordered so the definition is never false — the shared definition at home lands first, so no consumer repository builds against a shared requirement or contract that has not landed. The workspace spans the federation: the home repo plus the repositories its pointers name.
+
 ## The axiom
 
 Traditional lifecycles treat understanding as a phase that precedes building: understand first, then build. It is not a phase. Common understanding is a continuous process that co-evolves with the artifact, and it is reached *through* building — the artifact is the only medium concrete enough for stakeholders to discover what they actually think. Waterfall assumes the understanding can be complete upfront; agile accepts iteration but institutionalizes it around ceremonies instead of around the formation of understanding itself.

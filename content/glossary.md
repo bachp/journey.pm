@@ -31,6 +31,12 @@ Terms are grouped, not alphabetical: each group is a place where a conversation 
 
 <dt id="snapshot">Product Definition Snapshot</dt>
 <dd>A frozen copy of the definition. A Snapshot is itself a Provenance Artifact: it explains one moment, and is frozen from the moment it is made.</dd>
+
+<dt id="product-home-repo">Product home repo</dt>
+<dd>When the Product Definition spans repositories, the repository that carries the whole-product Maintained Artifacts and the Meta Artifacts, and the repository a journey departs from. Repo-local Maintained Artifacts and code stay in their own repositories. <a href="/methodology/#when-the-product-spans-repositories">Developed here</a>.</dd>
+
+<dt id="pointer">Pointer</dt>
+<dd>A line in the home repo's agent instructions naming another repository and where to find it, so an agent working from the home repo can open or clone it. Navigation, not an artifact: it is Meta — it frames the definition without being part of it.</dd>
 </dl>
 
 ## The journey
@@ -58,7 +64,7 @@ Terms are grouped, not alphabetical: each group is a place where a conversation 
 <dd>The full act that ends a journey: the deltas fold into the Product Definition <em>and</em> the journey freezes into its record, both outputs produced at once. <strong>Merge is the mechanic the return culminates in</strong> — the two are never interchangeable.</dd>
 
 <dt id="workspace">Workspace</dt>
-<dd>What an agent works against: the Product Definition plus the journey's Provenance Artifacts. On a branch, that is the files checked out; against another system of record, the equivalent. It is the agent's only memory — nothing it needs may live outside it.</dd>
+<dd>What an agent works against: the Product Definition plus the journey's Provenance Artifacts. Where the definition spans repositories, the <a href="#product-home-repo">home repo</a> together with the repositories its pointers name. On a branch, that is the files checked out; against another system of record, the equivalent. It is the agent's only memory — nothing it needs may live outside it.</dd>
 
 <dt id="trivial-lane">Trivial lane</dt>
 <dd>The short path for changes with no new observable behavior — typo fixes, config tweaks, copy edits. It bypasses the intent gate and still verifies behavior. Eligibility is a risk judgement: evidence found inside the lane reclassifies the journey.</dd>
