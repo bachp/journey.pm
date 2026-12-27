@@ -1,2 +1,6 @@
 public/
 .zola_cache/
+
+
+# APM dependencies
+apm_modules/

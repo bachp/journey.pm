@@ -1,0 +1,39 @@
+lockfile_version: '4'
+apm_version: 0.39.4
+manifest_targets:
+- copilot
+- opencode
+dependencies:
+- repo_url: bachp/skills
+  name: uneven-u
+  host: git.bach.ch
+  resolved_commit: dee28653a1e367745853c1548600686ce48fa808
+  version: unknown
+  virtual_path: writing/uneven-u
+  is_virtual: true
+  package_type: claude_skill
+  deployed_files:
+  - .agents/skills/uneven-u
+  - .agents/skills/uneven-u/SKILL.md
+  deployed_file_hashes:
+    .agents/skills/uneven-u/SKILL.md: sha256:ac992bf802aae3dda507dab5d0d98fb90a4d0adb519bff6d5c095bc9ff41ced7
+  content_hash: sha256:26b4fca72fe3a2367a4d5fe9c000d62e2e8663aee4b0c53fd9c81d9a440e0edd
+deployments:
+- kind: project-relative
+  target: copilot
+  value: .agents/skills/uneven-u
+  runtime: null
+  scope: project
+  owners:
+  - git.bach.ch/bachp/skills/writing/uneven-u
+  active_owner: git.bach.ch/bachp/skills/writing/uneven-u
+  content_hash: null
+- kind: project-relative
+  target: copilot
+  value: .agents/skills/uneven-u/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - git.bach.ch/bachp/skills/writing/uneven-u
+  active_owner: git.bach.ch/bachp/skills/writing/uneven-u
+  content_hash: sha256:ac992bf802aae3dda507dab5d0d98fb90a4d0adb519bff6d5c095bc9ff41ced7

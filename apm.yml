@@ -1,0 +1,9 @@
+name: journey-pm
+version: 1.0.0
+targets:
+  - copilot
+  - opencode
+dependencies:
+  apm:
+    - git: ssh://gitea@git.bach.ch/bachp/skills.git
+      path: writing/uneven-u

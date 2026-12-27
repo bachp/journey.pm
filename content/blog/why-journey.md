@@ -1,5 +1,5 @@
 +++
-title = "Why 'journey'"
+title = "What's a journey?"
 date = 2026-08-31
 weight = 2
 description = "The naming story: why it is called a journey — the round-trip requirement, the etymology, and a Swiss legal precedent running at national scale."
@@ -7,15 +7,13 @@ description = "The naming story: why it is called a journey — the round-trip r
 tags = ["naming"]
 +++
 
-The name has to carry two of the four artifact regimes at once. Harder: it has to make the relationship between them obvious. Every artifact belongs to one of four types. The name carries the Maintained artifacts that govern — their sum is the Product Definition — and the Provenance artifacts that explain, frozen at the return.
-
-An explorer leaving a village shows what that pairing asks of a word. The village is the permanent, shared home that every return improves. The journey is the trip itself: the departure, the adventure, and the return carrying goods and knowledge.
-
-So the analogy fixes the *relationship* between the two, not just their names. Journeys exist to improve the definition. Records exist to explain how the definition got its shape.
+In a new methodology, a name is not a label; it is the primary interface for the user's mental model. It must make the relationship between different artifact regimes—the governing and the explanatory—immediately obvious. Consider the analogy of an explorer leaving a village: the village is the permanent, shared home that every return improves, while the journey is the trip that brings back the gains. In this frame, journeys exist to improve the definition, and records exist to explain how the definition got its shape. The name "journey" was chosen because it encodes this specific round-trip requirement.
 
 ## The round-trip requirement
 
-The name came before the artifact model existed, and it fit well enough. The model turns that fit into a lock. The rule is simple: **the name must promise a return that improves the departure point.** Few names pass. Line up the obvious candidates:
+To be effective, the name must promise a return that improves the departure point. Most common industry terms for units of work fail this test because they imply closure or disposable status rather than improvement of the home base. When a task is "closed," it is simply removed from the queue; the knowledge it produced is often lost or buried in a chat thread.
+
+Comparing candidates like "Ticket", "Epic", or "Sprint" reveals that most center the outbound leg or the time-box, rather than the return. "Journey" is the only candidate in which the "home" is already part of the word's frame:
 
 | Candidate | Why it fails |
 |---|---|
@@ -28,7 +26,8 @@ The name came before the artifact model existed, and it fit well enough. The mod
 | Sprint | A time-box, not a unit of understanding — and the ceremony the methodology explicitly replaces. |
 | **Journey** | Departure from home, adventure, return with gains. The home is part of the word's frame: a journey is defined by its round trip. An everyday word, zero jargon cost. |
 
-Some fail on the return, some on the home. The rest name something else entirely: plumbing, an assignment, a time-box. Journey is the one candidate in which the home is already part of the word. And an everyday word costs nothing to adopt.
+By making the round-trip implicit, the name eliminates the need to explain the return requirement as a separate rule. The return is not an extra step; it is the point of the word.
+"Journey" is the only candidate in which the home is already part of the word. By making the round-trip implicit, the name eliminates the need to explain the return requirement as a separate rule.
 
 ## The etymological bonus
 
